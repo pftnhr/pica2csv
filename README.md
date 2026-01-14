@@ -7,10 +7,12 @@ pica2csv.py converts complex PICA data sets, which consist of rows with differen
 Copy `pica2csv.py` to a directory of your choice, change to that directory and call it as follows:
 
 Extract all keys in the file (default):
-    ```python script.py data.txt output.csv```
+
+    python script.py data.txt output.csv
 
 Extract only specific keys in the file:
-    ```python pica2csv.py data.txt output.csv --key 3000 4000 7100```
+
+    python pica2csv.py data.txt output.csv --key 3000 4000 7100
 
 The examples shown assume that `pica2csv.py` and `data.txt` are located in the same directory. The `output.csv` is then written to the same directory.
 
