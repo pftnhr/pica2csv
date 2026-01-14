@@ -12,7 +12,7 @@ Extract all keys in the file (default):
 
 Extract only specific keys in the file:
 
-    python pica2csv.py data.txt output.csv --key 3000 4000 7100
+    python pica2csv.py data.txt output.csv --key 2000 4000 7800
 
 The examples shown assume that `pica2csv.py` and `data.txt` are located in the same directory. The `output.csv` is then written to the same directory.
 
